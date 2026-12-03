@@ -1,0 +1,16 @@
+# Files that make up the system-design-coach skill. Only these go into the release zip.
+# Paths are relative to the repository root; the skills/system-design-coach/ prefix is removed inside the zip.
+LICENSE
+skills/system-design-coach/SKILL.md
+skills/system-design-coach/references/architecture-patterns.md
+skills/system-design-coach/references/design-workflow.md
+skills/system-design-coach/references/quality-gates.md
+skills/system-design-coach/templates/architecture-pack/01-prd.md
+skills/system-design-coach/templates/architecture-pack/02-hld.md
+skills/system-design-coach/templates/architecture-pack/03-dfd.md
+skills/system-design-coach/templates/architecture-pack/04-lld.md
+skills/system-design-coach/templates/architecture-pack/05-adrs.md
+skills/system-design-coach/templates/architecture-pack/06-operations-risk-validation.md
+skills/system-design-coach/templates/architecture-pack/README.md
+skills/system-design-coach/templates/architecture-pack/quick-start-example.md
+skills/system-design-coach/templates/architecture-pack/quick-start.md
